@@ -1,0 +1,93 @@
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #172033;
+  background: #eef2f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#app,
+.join-page,
+.video-page {
+  min-height: 100vh;
+}
+
+.join-page {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.join-card {
+  width: min(420px, 100%);
+  display: grid;
+  gap: 16px;
+  padding: 32px;
+  border: 1px solid #dce3ed;
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 16px 40px rgba(23, 32, 51, 0.1);
+}
+
+.join-card h1 {
+  margin: 0 0 8px;
+}
+
+.join-card label {
+  display: grid;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.join-card input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.join-card button {
+  padding: 11px 16px;
+  border: 0;
+  border-radius: 8px;
+  color: white;
+  background: #2563eb;
+  cursor: pointer;
+}
+
+.join-card button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.video-page,
+.call-status {
+  background: #10131a;
+}
+
+.call-status {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: white;
+}
+
+.call-error {
+  color: #fecaca;
+}
